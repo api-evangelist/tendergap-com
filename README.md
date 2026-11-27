@@ -1,4 +1,4 @@
-# Tendergap
+# TenderGap
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,17 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tendergap provides market intelligence data through a paid API model, offering free aggregate previews and paid detailed competitor maps, monthly market watches, and company dossiers. Users can access data via HTTP endpoints, with optional X-Credit-Token authentication for agents. The service includes both human-friendly payment via Stripe and a token‑deposit system for automated access. Documentation and terms are available via llms.txt, and the platform emphasizes compliance with data licensing and privacy standards.
+TenderGap provides a data platform that aggregates and visualizes public procurement and tender information across multiple European countries. It offers searchable competitor maps, company records, and price feeds, updating daily with dated and stamped data. Users can access sector‑specific insights without needing to register, paying via card for on‑demand reports. The service emphasizes transparency in public contracts, helping consultants, suppliers, and analysts understand who wins bids and why.
 
-**Areas:** Company · Market-Intelligence · API · Data · Competitive-Analysis
+**Areas:** Procurement · Data · Analytics · Europe · Transparency · Competition
 
-## Tendergap on APIs.io
+## TenderGap on APIs.io
 
-Everything profiled for Tendergap is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tendergap-com/](https://apis.io/providers/tendergap-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for TenderGap is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tendergap-com/](https://apis.io/providers/tendergap-com/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (1)
 
-- [Tendergap API](https://apis.io/apis/tendergap-com/tendergap-api/) — Tendergap API (no public OpenAPI spec discovered)
+- [TenderGap API](https://apis.io/apis/tendergap-com/tendergap-api/) — Public procurement data API (access gated behind payment/authentication)
 
 ### Published properties
 
@@ -84,28 +84,31 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Tendergap Domain Security](https://apis.io/security/tendergap-com/tendergap-com-domain-security/)
+- [TenderGap Domain Security](https://apis.io/security/tendergap-com/tendergap-com-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://tendergap.com/)
+- [API reference](https://tendergap.com/v1/feeds/)
+- [Terms of service](https://tendergap.com/impressum/terms)
+- [Privacy policy](https://tendergap.com/impressum/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 3.8** — minimal · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 9.1** — minimal · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 60.7 |
+| Discoverability | 53.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Developer ergonomics | 7.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 3.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -131,11 +134,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tendergap-com/](https://apis.io/providers/tendergap-com/).
 
@@ -143,7 +143,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tendergap: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TenderGap: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
